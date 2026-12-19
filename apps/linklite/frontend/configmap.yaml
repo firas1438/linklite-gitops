@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  namespace: linklite
+data:
+  VITE_API_BASE_URL: "http://api.linklite.local"
+  VITE_GOOGLE_CLIENT_ID: "48843619870-cp4fcnovs7i3jf99alqol4m22n7891df.apps.googleusercontent.com"
