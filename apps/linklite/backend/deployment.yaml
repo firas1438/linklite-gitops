@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: firasbenal1/linklite-backend:REPLACE_WITH_GIT_SHA
+          image: firasbenal1/linklite-backend:f2365b683f04b3a71e29a808b0fe89a3d1da3f1b
           ports:
             - containerPort: 8000
           env:

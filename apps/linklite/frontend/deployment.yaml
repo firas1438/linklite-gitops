@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: firasbenal1/linklite-frontend:REPLACE_WITH_GIT_SHA
+          image: firasbenal1/linklite-frontend:f2365b683f04b3a71e29a808b0fe89a3d1da3f1b
           ports:
             - containerPort: 3000
           env:
